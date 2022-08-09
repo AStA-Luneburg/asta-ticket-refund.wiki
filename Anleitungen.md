@@ -1,1 +1,2 @@
 ## Verfügbare Anleitungen
+- [[Admin Dashboard]]
