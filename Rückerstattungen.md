@@ -1,0 +1,51 @@
+> Im Dashboard können erhaltene Anträge auf Rückerstattungen verwaltet und neue erstellt werden.
+
+## Verwalten von Rückerstattungen
+
+- In der Liste sind alle erhaltenen Rückerstattungen zu finden
+  - Hier ist auch einsehbar, ob diese bereits exportiert wurden
+  - _**Jede Rückerstattung kann Teil von nur einem Export sein, damit diese nicht mehrmals überwiesen werden!**_
+
+<br />
+
+| Liste aller Rückerstattungen | Filtern der Rückerstattung |
+|---|---|
+| ![screenshot-refunds](https://user-images.githubusercontent.com/10093858/183739063-01b04024-e38a-4ab9-b7dd-3c4494d4bb1a.png) | ![screenshot-refunds_filters](https://user-images.githubusercontent.com/10093858/183739164-0dbef0dc-339d-4e99-84a2-7309d8445f41.png) |
+| **Anzeigen einer Rückerstattung** (bereits exportiert) | **Anzeigen einer Rückerstattung** (nicht exportiert) |
+| ![screenshot-refund_view_exported](https://user-images.githubusercontent.com/10093858/183741879-72e3f363-315f-4c4e-9f86-b4fb79df69b1.png) | ![screenshot-refund_view](https://user-images.githubusercontent.com/10093858/183742101-685bb7a6-2482-4b11-b2d0-bffea8cba6fb.png) |
+
+<br />
+
+### Erstellen
+- Rückerstattung können z.B. bei Problemen mit E-Mail Verifizierung manuell erstellt werden
+- Es ist nur 1 Rückerstattung pro Studierende*r möglich
+
+<br />
+
+| Manuelle Erstellung einer Rückerstattung | Erstellung: Suchen nach Studierenden |
+|---|---|
+| ![screenshot-refund_create_empty_small](https://user-images.githubusercontent.com/10093858/183741183-173dbe60-8f70-4d2c-b133-be3aa4399394.png) | ![screenshot-refund_create_search](https://user-images.githubusercontent.com/10093858/183739375-0ab7a99e-9861-48bf-9631-a4e362a9c710.png) |
+
+<br />
+
+### Bearbeiten und Löschen der Daten
+- Die Daten auch bearbeitet und gelöscht werden.
+- _**Das ist allerdings nur möglich, solange die Rückerstattung noch nicht teil eines Exports ist!**_
+
+<br />
+
+| Bearbeitung einer Rückerstattung | Löschen einer Rückerstattung |
+|---|---|
+| ![screenshot-refund_edit](https://user-images.githubusercontent.com/10093858/183741517-75dbf4f0-a177-468f-8231-178a5939fe0a.png) | ![screenshot-refund_delete](https://user-images.githubusercontent.com/10093858/183741533-5be552da-8a55-4397-8df6-b97f5210eb86.png) |
+
+<br />
+
+### Anonymisieren nach Export
+- Wenn die Rückerstattung Teil eines Exports ist, dann können diese nicht mehr gelöscht werden.
+- Damit wird sichergestellt, dass Studierende nicht mehrere Anträge stellen können.
+- Um Datenschutz sicherzustellen, können Bankdaten nach einem Export anonymisiert werden.
+  - _**Dies löscht Kontoinhaber*in und IBAN, und kann also im Zweifelsfall zu Datenverlust führen!**_
+
+| Anonymisieren | Nach der Anonymisierung |
+|---|---|
+| ![screenshot-refund_anonymize](https://user-images.githubusercontent.com/10093858/183743098-63ccec40-8c37-41c6-8e17-1c11388b66d1.png) | ![screenshot-refund_view_anonymized](https://user-images.githubusercontent.com/10093858/183743254-c62ce0af-0091-4006-a769-bd7c4a47b776.png) |
