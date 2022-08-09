@@ -1,0 +1,1 @@
+## Eine Anleitung zur Installation ist in der [README](https://github.com/AStA-Luneburg/asta-ticket-refund) verfügbar!
