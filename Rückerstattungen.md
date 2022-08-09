@@ -34,9 +34,10 @@
 
 <br />
 
+
 | Bearbeitung einer Rückerstattung | Löschen einer Rückerstattung |
 |---|---|
-| [![screenshot-refund_edit](https://user-images.githubusercontent.com/10093858/183741517-75dbf4f0-a177-468f-8231-178a5939fe0a.png)](https://user-images.githubusercontent.com/10093858/183741517-75dbf4f0-a177-468f-8231-178a5939fe0a.png) | [![screenshot-refund_delete](https://user-images.githubusercontent.com/10093858/183741533-5be552da-8a55-4397-8df6-b97f5210eb86.png)](https://user-images.githubusercontent.com/10093858/183741533-5be552da-8a55-4397-8df6-b97f5210eb86.png) |
+| [![screenshot-refund_edit_small](https://user-images.githubusercontent.com/10093858/183750208-75648a09-e39f-4a37-bc5d-8b776c9807b0.png)](https://user-images.githubusercontent.com/10093858/183750208-75648a09-e39f-4a37-bc5d-8b776c9807b0.png) | [![screenshot-refund_delete_small](https://user-images.githubusercontent.com/10093858/183750424-7670e73b-e068-4eca-85db-c32b3a24bddb.png)](https://user-images.githubusercontent.com/10093858/183750424-7670e73b-e068-4eca-85db-c32b3a24bddb.png) |
 
 <br />
 
@@ -48,6 +49,9 @@
 
 <br />
 
+
+
+
 | Anonymisieren | Nach der Anonymisierung |
 |---|---|
-| [![screenshot-refund_anonymize](https://user-images.githubusercontent.com/10093858/183743098-63ccec40-8c37-41c6-8e17-1c11388b66d1.png)](https://user-images.githubusercontent.com/10093858/183743098-63ccec40-8c37-41c6-8e17-1c11388b66d1.png) | [![screenshot-refund_view_anonymized](https://user-images.githubusercontent.com/10093858/183743254-c62ce0af-0091-4006-a769-bd7c4a47b776.png)](https://user-images.githubusercontent.com/10093858/183743254-c62ce0af-0091-4006-a769-bd7c4a47b776.png) |
+| [![screenshot-refund_anonymize_small](https://user-images.githubusercontent.com/10093858/183750661-a84d0b66-5dfe-4b07-ae95-26ef8dd2cd96.png)](https://user-images.githubusercontent.com/10093858/183750661-a84d0b66-5dfe-4b07-ae95-26ef8dd2cd96.png) | [![screenshot-refund_view_anonymized_small](https://user-images.githubusercontent.com/10093858/183750780-7ec06bd6-f3b3-4412-b3cc-dce6ad2e1d89.png)](https://user-images.githubusercontent.com/10093858/183750780-7ec06bd6-f3b3-4412-b3cc-dce6ad2e1d89.png) |
