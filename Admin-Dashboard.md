@@ -1,1 +1,1 @@
-Das Admin-Dashboard wird zur Verwaltung der Daten verwendet.
+Das Admin-Dashboard wird zur Verwaltung der Daten verwendet. Es kann unter der URL `/admin` erreicht werden.
