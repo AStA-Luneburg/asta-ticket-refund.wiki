@@ -9,13 +9,11 @@
 - Wenn der/die Studierende einen Antrag gestellt hat, ist dieser hier auch einsehbar.
 
 
-| Erstellen | Bearbeiten |
+| Liste aller berechtigten Studierenden | Erstellen |
 |---|---|
-| ![Screenshot Studierenden erstellen](https://user-images.githubusercontent.com/10093858/183735677-77ec8653-be07-49f2-baec-834c42c2ba03.png) | ![Screenshot Studierenden bearbeiten](https://user-images.githubusercontent.com/10093858/183735751-cf988889-4e3e-4627-91cd-8ebb013f3283.png) |
-| Verlinkte Rückerstattung |  |
-| ![screenshot-student_edit_with_refund](https://user-images.githubusercontent.com/10093858/183736198-d2fd61c6-66d8-4720-885f-d73f83f77b0b.png)
- |  |
-
+| ![screenshot-students](https://user-images.githubusercontent.com/10093858/183737537-861c5c60-2678-4bd8-bf67-0cff356b4a32.png) | ![Screenshot Studierenden erstellen](https://user-images.githubusercontent.com/10093858/183735677-77ec8653-be07-49f2-baec-834c42c2ba03.png) |
+| Bearbeiten | Verlinkte Rückerstattung |
+| ![Screenshot Studierenden bearbeiten](https://user-images.githubusercontent.com/10093858/183735751-cf988889-4e3e-4627-91cd-8ebb013f3283.png) | ![screenshot-student_edit_with_refund](https://user-images.githubusercontent.com/10093858/183736198-d2fd61c6-66d8-4720-885f-d73f83f77b0b.png) |
 
 <br />
 
