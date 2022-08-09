@@ -1,0 +1,1 @@
+Das Admin-Dashboard wird zur Verwaltung der Daten verwendet.
